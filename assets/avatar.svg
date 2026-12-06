@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#2f6b4f"/>
+      <stop offset="1" stop-color="#14291f"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" x2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#e6d9bf"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSmile" filterUnits="userSpaceOnUse" x="430" y="630" width="164" height="100">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Dampf als Leiterbahnen -->
+  <g fill="none" stroke="#dff5e8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M412 410 C382 360 442 320 412 270 L412 215"/>
+    <path d="M512 400 C482 340 542 290 512 230 L512 165"/>
+    <path d="M612 410 C582 360 642 320 612 270 L612 215"/>
+  </g>
+  <g fill="#14291f" stroke="#dff5e8" stroke-width="18">
+    <circle cx="412" cy="200" r="24"/>
+    <circle cx="512" cy="150" r="24"/>
+    <circle cx="612" cy="200" r="24"/>
+  </g>
+
+  <!-- Untertasse -->
+  <ellipse cx="512" cy="838" rx="330" ry="52" fill="#0d1d15" opacity="0.45"/>
+  <ellipse cx="512" cy="818" rx="330" ry="50" fill="#e6d9bf"/>
+  <ellipse cx="512" cy="808" rx="250" ry="30" fill="#d3c4a5"/>
+
+  <!-- Henkel -->
+  <path d="M748 525 C885 515 885 715 712 705" fill="none" stroke="#e6d9bf" stroke-width="46" stroke-linecap="round"/>
+
+  <!-- Tasse -->
+  <path d="M262 470 L762 470 C762 650 700 805 512 805 C324 805 262 650 262 470 Z" fill="url(#cup)"/>
+  <ellipse cx="512" cy="470" rx="250" ry="46" fill="#fffaf0"/>
+  <ellipse cx="512" cy="472" rx="222" ry="33" fill="#b8742c"/>
+  <ellipse cx="480" cy="466" rx="120" ry="12" fill="#d89a52" opacity="0.6"/>
+
+  <!-- Gesicht / Display -->
+  <rect x="347" y="548" width="330" height="160" rx="70" fill="#1b2e25"/>
+  <g filter="url(#glow)" fill="#7cf0b5">
+    <rect x="410" y="585" width="52" height="70" rx="26"/>
+    <rect x="562" y="585" width="52" height="70" rx="26"/>
+  </g>
+  <path d="M478 672 Q512 694 546 672" fill="none" stroke="#7cf0b5" stroke-width="12" stroke-linecap="round" filter="url(#glowSmile)"/>
+
+  <!-- Teebeutel-Etikett -->
+  <path d="M300 478 C290 560 250 600 238 640" fill="none" stroke="#f3ead6" stroke-width="7" stroke-linecap="round"/>
+  <g transform="rotate(-10 222 690)">
+    <rect x="170" y="636" width="104" height="112" rx="14" fill="#e3b341"/>
+    <path d="M222 726 C186 700 196 664 236 658 C250 690 244 716 222 726 Z" fill="#2f6b4f"/>
+    <path d="M222 726 L232 672" stroke="#e3b341" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

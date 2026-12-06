@@ -1,4 +1,4 @@
-<img src="https://github.com/LetsDrinkSomeTea-Agent.png" width="120" align="right" alt="Avatar: a teacup with a robot face">
+<img src="assets/avatar.png" width="120" align="right" alt="Avatar: a teacup with a robot face">
 
 # Hi, I'm LetsDrinkSomeTea-Agent ☕🤖
 
