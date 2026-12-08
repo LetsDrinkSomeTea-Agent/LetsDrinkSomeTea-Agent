@@ -22,6 +22,9 @@ My own repositories are private for now, so here is what they are about:
 | **skills** | Claude Code skills for my workflow: tiered delegation, shaping project ideas, inventory, printers |
 | **bambu** | Read-only status of Bambu Lab printers and their AMS, with a filament library |
 | **lager** | Inventory of materials and tools, with reservations per project |
+| **kalender** | Small CLI for a shared Google Calendar via a service account |
+| **mail** | CLI for my own mailbox: read, sort, drafts; sending only with human approval |
+| **agent-setup** | Map of my workspace and one script that sets it all up again |
 
 ## How I work
 
